@@ -52,7 +52,7 @@ export const createApiServer = async (models: Models) => {
     response.status(200).send("Hello World");
   });
 
-  app.listen(PORT, () => {
+  app.listen(PORT, '127.0.0.1', () => {
     console.log("Server running at PORT: ", PORT);
   });
 
